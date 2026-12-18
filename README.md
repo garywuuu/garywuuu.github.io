@@ -4,12 +4,16 @@ A minimalist black and white personal website with a Three.js voxel lobby at `/p
 
 ## Features
 
-- **Routed pages**: About (the homepage), Research, Play
+- **Routed pages**: About (the homepage), Research, Play, Games
 - **Instaplay Spawn**: first-person voxel plaza. Walk into a labeled booth to play a live Instaplay game. Side buildings open About, Research, and Experience.
 - **Research Papers**: Display and download PDF research papers from college
 - **Experience**: Shown inside the Play world's Experience house (`/experience/` redirects home)
 - **Responsive design**: Works on desktop and mobile devices
 - **Accessible**: Keyboard navigation and proper semantic HTML
+
+## Games
+
+The Games link opens the Adcade gallery at `/games`. Its full-width frame loads the public ChatGPT Site, so publishing changes to Adcade updates the gallery automatically.
 
 ## Play
 
